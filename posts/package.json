@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "axios": "^1.11.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  },
+  "name": "posts",
+  "version": "1.0.0",
+  "main": "PostsService.js",
+  "devDependencies": {},
+  "scripts": {
+    "start": "node postsService.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
